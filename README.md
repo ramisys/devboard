@@ -32,8 +32,7 @@ npm install
 
 ### Running the App
 
-The Vite development server is not configured yet. Once the React and Vite
-setup is in place, the app will be started with:
+Start the Vite development server with:
 
 ```bash
 npm run dev
