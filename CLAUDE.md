@@ -60,3 +60,12 @@ Before making significant changes:
 6. Avoid modifying unrelated files.
 
 Do not rewrite working code unnecessarily.
+
+
+## Feature-Specific Rules
+
+- Task forms must reject empty or whitespace-only required fields before submission.
+- Form controls must have accessible labels, and validation errors must be programmatically associated with their corresponding fields.
+- New interactive features must include automated tests covering valid behavior, validation failures, and important edge cases.
+- Task collections must preserve previously created tasks instead of replacing the existing task.
+- AI-generated changes must be verified by running the relevant test suite and production build before completion.
